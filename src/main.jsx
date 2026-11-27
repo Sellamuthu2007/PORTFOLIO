@@ -39,7 +39,7 @@ const urls = createBrowserRouter(
     },
   ],
   {
-    basename: "/PORTFOLIO", // 👈 THIS FIXES THE "NO ROUTES MATCHED" RECTIFIER EXCEPTION
+    basename: "/", // 👈 THIS FIXES THE "NO ROUTES MATCHED" RECTIFIER EXCEPTION
   },
 );
 createRoot(document.getElementById("root")).render(
