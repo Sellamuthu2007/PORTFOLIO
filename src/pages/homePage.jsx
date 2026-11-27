@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 
 import Footer from "../components/footer";
-import person from "../assets/My_Photo.png";
+import person from "../assets/My_Photo.jpg";
 import Navbar from "../components/navbar";
 import TextType from "../components/reactbits/TextType";
 
