@@ -59,7 +59,7 @@ export default function Homepage() {
               >
                 <div>
                   <a
-                    download="Sella_Resume"
+                    download="SELLAMUTHU R-RESUME"
                     href="/RESUME.pdf"
                     target="_blank"
                     className="btn btn-primary"
